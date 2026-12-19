@@ -69,7 +69,7 @@ npx fixearly
 | [compromise#1258](https://github.com/spencermountain/compromise/pull/1258) · 12.2k★ | 동사 정규화가 선택한 단어 대신 문장 전체를 반환 |
 | [compiler-explorer#9461](https://github.com/compiler-explorer/compiler-explorer/pull/9461) · 19.2k★ | Windows 함수 이름이 필터에서 사라짐 |
 | [framework7#4405](https://github.com/framework7io/framework7/pull/4405) · 18.8k★ | index.html 이 없는 경로에서도 browserHistoryRoot 를 추측해 딥링크가 '/' 로 |
-| [ghost#31677](https://github.com/TryGhost/Ghost/pull/31677) · 56.1k★ | 댓글 스레드 그래프의 깊이 Map 쓰기만 함 |
+| [ghost#31677](https://github.com/TryGhost/Ghost/pull/31677) · 56k★ | 댓글 스레드 그래프의 깊이 Map 쓰기만 함 |
 | [angular#71389](https://github.com/angular/angular/pull/71389) · 101.6k★ | ICU 를 한 번 잡은 뒤 다음 속성 번역의 ICU 를 놓침 |
 | [LaTeX-Workshop#5007](https://github.com/James-Yu/LaTeX-Workshop/pull/5007) · 12.5k★ | outline 설정을 바꿔도 캐시된 매크로 인자가 안 붙음 |
 | [ag-ui#3118](https://github.com/ag-ui-protocol/ag-ui/pull/3118) · 23k★ | 비동기 onNewMessage·onNewToolCall 훅을 기다리지 않음 |
@@ -90,8 +90,8 @@ npx fixearly
 | [readest#6687](https://github.com/readest/readest/pull/6687) · 27.4k★ | RAG 색인 상태 Map 쓰기만 함 |
 | [cherry-studio#21363](https://github.com/CherryHQ/cherry-studio/pull/21363) · 54.5k★ | 채우기만 하고 읽지 않는 Map 3개 |
 | [turborepo#14433](https://github.com/vercel/turborepo/pull/14433) · 31.5k★ | 중복 검사 Set 을 안 읽어 codemod 가 중복 이름을 만듦 |
-| [promptfoo#11464](https://github.com/promptfoo/promptfoo/pull/11464) · 28.5k★ | 실패 테스트 재실행이 추출 테스트마다 전부 다시 직렬화 |
-| [ghost#31019](https://github.com/TryGhost/Ghost/pull/31019) · 56.1k★ | 댓글 신고 이메일의 조회 3회 직렬 |
+| [promptfoo#11464](https://github.com/promptfoo/promptfoo/pull/11464) · 28.6k★ | 실패 테스트 재실행이 추출 테스트마다 전부 다시 직렬화 |
+| [ghost#31019](https://github.com/TryGhost/Ghost/pull/31019) · 56k★ | 댓글 신고 이메일의 조회 3회 직렬 |
 | [Babylon.js#18980](https://github.com/BabylonJS/Babylon.js/pull/18980) · 26.7k★ | 채우기만 하고 읽지 않는 Map |
 | [rollup#6534](https://github.com/rollup/rollup/pull/6534) · 26.3k★ | ES 청크 재내보내기 이름 반복 검색 |
 | [angular#71119](https://github.com/angular/angular/pull/71119) · 101.6k★ | ::ng-deep 감지 정규식 lastIndex 누수 |
@@ -99,7 +99,7 @@ npx fixearly
 | [mikro-orm#8392](https://github.com/mikro-orm/mikro-orm/pull/8392) · 9.3k★ | M:N 소유 측 populate 가 부모마다 자식 전체를 다시 훑고 indexOf 로 정렬 |
 | [orval#4254](https://github.com/orval-labs/orval/pull/4254) · 6.7k★ | 읽지 않는 Set 이 리팩터 뒤에 남음 |
 | [mikro-orm#8391](https://github.com/mikro-orm/mikro-orm/pull/8391) · 9.3k★ | M:N 역방향 populate 가 부모마다 자식 전체를 다시 훑음 |
-| [n8n#40103](https://github.com/n8n-io/n8n/pull/40103) · 214.4k★ | credential 삭제 완료 전 명령 종료 |
+| [n8n#40103](https://github.com/n8n-io/n8n/pull/40103) · 214.5k★ | credential 삭제 완료 전 명령 종료 |
 | [angular#70977](https://github.com/angular/angular/pull/70977) · 101.6k★ | signal 입력 마이그레이션의 쓰기만 하는 Set |
 | [react#37699](https://github.com/facebook/react/pull/37699) · 251.5k★ | React 컴파일러 패스의 쓰기만 하는 컬렉션 |
 | [astro#17987](https://github.com/withastro/astro/pull/17987) · 64.7k★ | 빌드에서 쓰기만 하는 페이지 입력 집합 |
@@ -110,13 +110,13 @@ npx fixearly
 | [pnpm#14032](https://github.com/pnpm/pnpm/pull/14032) · 37.3k★ | 의존성 분할 안 미사용 Set |
 | [rollup#6482](https://github.com/rollup/rollup/pull/6482) · 26.3k★ | 청크 렌더 안 미사용 Map |
 | [typebot#2572](https://github.com/baptisteArno/typebot.io/pull/2572) · 10.8k★ | in-depth analytics 순차 await |
-| [ghost#29831](https://github.com/TryGhost/Ghost/pull/29831) · 56.1k★ | member 통계 안 미사용 Map |
-| [medusa#16233](https://github.com/medusajs/medusa/pull/16233) · 37.7k★ | cart variant lookup O(n²) |
-| [medusa#16188](https://github.com/medusajs/medusa/pull/16188) · 37.7k★ | translations batch match O(n²) |
-| [ghost#29704](https://github.com/TryGhost/Ghost/pull/29704) · 56.1k★ | growth stats 집계 3회 직렬 |
+| [ghost#29831](https://github.com/TryGhost/Ghost/pull/29831) · 56k★ | member 통계 안 미사용 Map |
+| [medusa#16233](https://github.com/medusajs/medusa/pull/16233) · 37.8k★ | cart variant lookup O(n²) |
+| [medusa#16188](https://github.com/medusajs/medusa/pull/16188) · 37.8k★ | translations batch match O(n²) |
+| [ghost#29704](https://github.com/TryGhost/Ghost/pull/29704) · 56k★ | growth stats 집계 3회 직렬 |
 | [vite#23114](https://github.com/vitejs/vite/pull/23114) · 84.5k★ | pure CSS 청크 선형 조회 |
-| [n8n#34899](https://github.com/n8n-io/n8n/pull/34899) · 214.4k★ | resource-mapper schema validation O(n²) |
-| [nocodb#14309](https://github.com/nocodb/nocodb/pull/14309) · 65.7k★ | user field validation O(n²) |
+| [n8n#34899](https://github.com/n8n-io/n8n/pull/34899) · 214.5k★ | resource-mapper schema validation O(n²) |
+| [nocodb#14309](https://github.com/nocodb/nocodb/pull/14309) · 65.8k★ | user field validation O(n²) |
 | [outline#13117](https://github.com/outline/outline/pull/13117) · 41.6k★ | markdown import merge O(n²) |
 
 **닫힌 것 33건.**
